@@ -4,6 +4,8 @@
 
 **Testing on an 8 GB VRAM / 32 GB RAM laptop whether local LLM deployment delivers real daily utility or is mostly hardware flexing**
 
+> **Reading room (invite only):** fuller design notes, diagrams and progress. [Sign in with your email →](https://invite.evanh.dev/t1-4/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 There is plenty of hype around running open-weight LLMs locally, along with confusing quantization charts and benchmarks. On a regular consumer laptop (8 GB VRAM + 32 GB RAM), the practical question is much simpler: **compared with calling a cloud API, where do local models genuinely help real engineering workflows and everyday life — and where are they just slow, fragile novelty?**
