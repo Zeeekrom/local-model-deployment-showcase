@@ -4,7 +4,10 @@
 
 **Testing on an 8 GB VRAM / 32 GB RAM laptop whether local LLM deployment delivers real daily utility or is mostly hardware flexing**
 
-> **Reading room (invite only):** fuller design notes, diagrams and progress. [Sign in with your email →](https://invite.evanh.dev/t1-4/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+> [!IMPORTANT]
+> **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
+>
+> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t1-4/)
 
 ## The idea
 
