@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Testing on an 8 GB VRAM / 32 GB RAM laptop whether local LLM deployment delivers real daily utility or is mostly hardware flexing**
+**Testing on an 8 GB VRAM / 32 GB RAM laptop whether local LLM deployment delivers real daily utility or is mostly hardware flexing**. **Research**: nothing has been benchmarked yet.
+
+| | |
+|---|---|
+| **Problem** | There is a lot of hype about running open-source AI models on your own laptop, and little that says which everyday jobs it genuinely helps with and which it only makes slower and more fiddly. |
+| **What I built** | So far, a survey of my own laptop's hardware and a shortlist of open-source models that fit it, using Ollama (an existing tool that downloads and runs open-source models). The side-by-side comparison with a cloud API, with one verdict per kind of task, is the plan and has not started. |
+| **Key choice** | I count only the 8 GB of real graphics memory, not the extra memory Windows borrows from the system and also lists, because counting it would pick models that fit on paper and run slowly in practice. I also do not assume local should replace the cloud: each kind of task gets its own verdict. |
+| **Results** | No benchmark results yet: 0 comparison runs on this laptop as of 14 December. What exists is a measured hardware profile (8 GB graphics memory, 32 GB RAM) and a shortlist drawn from 11 outside articles, whose speed figures come from other people's machines. |
+| **My part, AI's part** | AI coding agents (Antigravity, Claude Code) keep the project files and notes up to date. I set the question and the rules, redirected the goal on 6 December, and accept or reject every change. Nothing has been benchmarked yet, so there is no output to check. |
+| **What went wrong, and limits** | The first goal only asked whether a model runs at all; on 6 December I redirected it to whether it beats a cloud API for real work. Limits: no benchmark has been run yet, and the speed figures in the survey come from other people's laptops and must be re-checked here. |
+| **Tools** | Ollama · Antigravity · Claude Code |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
