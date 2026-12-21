@@ -14,10 +14,7 @@
 | **What went wrong, and limits** | The first goal only asked whether a model runs at all; on 6 December I redirected it to whether it beats a cloud API for real work. Limits: no benchmark has been run yet, and the speed figures in the survey come from other people's laptops and must be re-checked here. |
 | **Tools** | Ollama · Antigravity · Claude Code |
 
-> [!IMPORTANT]
-> **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
->
-> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t1-4/)
+> A fuller write-up of this project (design notes, diagrams, data and selected code) comes with my job applications, or [ask me for it](https://invite.evanh.dev/request/).
 
 ## The idea
 
